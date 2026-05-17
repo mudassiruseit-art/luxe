@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Hotel | Food & Dining</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="food.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="preload" as="image" href="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=70">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+    <div id="preloader"><div class="loader-circle"></div><div class="loader-text">Loading LUXE...</div></div>
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="nav-overlay" id="nav-overlay"></div>
+
+    <header id="header">
+        <div class="logo"><a href="index.html" style="color:inherit;text-decoration:none;">LUXE.</a></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#rooms">Rooms</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#booking">Booking</a></li>
+                <li><a href="index.html#gallery">Gallery</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="food.html" class="nav-active">Dining</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="login.html">Admin</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <button id="theme-toggle" class="icon-btn"><i class="fa-solid fa-moon"></i></button>
+            <button class="icon-btn" id="cart-open-btn" aria-label="View Cart" style="position:relative;">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count" id="cart-count">0</span>
+            </button>
+            <a href="login.html" class="btn-outline">Admission Panel</a>
+            <div class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="food-hero">
+            <div class="food-hero-bg" id="food-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=70')"></div>
+            <div class="food-hero-overlay"></div>
+            <div class="food-hero-content">
+                <p class="food-hero-label">Culinary Excellence</p>
+                <h1 class="food-hero-title">Experience <span>Fine Dining</span><br>At Its Best</h1>
+                <p class="food-hero-sub">Indulge in a world of flavors crafted by our award-winning chefs. Order directly to your room or reserve a table.</p>
+                <div class="food-hero-btns">
+                    <a href="#menu-section" class="btn-primary"><i class="fa-solid fa-utensils"></i> Explore Menu</a>
+                    <a href="index.html#contact" class="btn-secondary"><i class="fa-solid fa-calendar-check"></i> Reserve Table</a>
+                </div>
+                <div class="food-hero-stats">
+                    <div class="fhs"><span class="fhs-num">50+</span><span class="fhs-label">Dishes</span></div>
+                    <div class="fhs-div"></div>
+                    <div class="fhs"><span class="fhs-num">3</span><span class="fhs-label">Restaurants</span></div>
+                    <div class="fhs-div"></div>
+                    <div class="fhs"><span class="fhs-num">4.9★</span><span class="fhs-label">Rating</span></div>
+                    <div class="fhs-div"></div>
+                    <div class="fhs"><span class="fhs-num">24/7</span><span class="fhs-label">Room Service</span></div>
+                </div>
+            </div>
+            <div class="food-hero-scroll"><span>Explore Menu</span><div class="scroll-line"></div></div>
+        </section>
+
+        <!-- MENU -->
+        <section class="menu-section section" id="menu-section">
+            <div class="container">
+                <div class="menu-header">
+                    <span class="section-label">Our Menu</span>
+                    <h2 class="section-title text-center">Exquisite Culinary Delights</h2>
+                    <p class="menu-subtitle">From hearty breakfasts to luxurious dinners — every dish crafted with the finest ingredients.</p>
+                </div>
+                <div class="food-filter-bar">
+                    <div class="food-search-wrap">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="food-search" placeholder="Search dishes…" autocomplete="off">
+                        <button class="food-search-clear" id="food-search-clear" style="display:none;"><i class="fa-solid fa-xmark"></i></button>
+                    </div>
+                    <div class="food-category-btns" id="food-categories">
+                        <button class="filter-btn active" data-category="all">All</button>
+                        <button class="filter-btn" data-category="Breakfast">Breakfast</button>
+                        <button class="filter-btn" data-category="Lunch">Lunch</button>
+                        <button class="filter-btn" data-category="Dinner">Dinner</button>
+                        <button class="filter-btn" data-category="Desserts">Desserts</button>
+                        <button class="filter-btn" data-category="Drinks">Drinks</button>
+                        <button class="filter-btn" data-category="Special">Chef's Special</button>
+                    </div>
+                </div>
+                <div class="food-results-bar">
+                    <span id="food-results-count"></span>
+                    <div class="food-sort-wrap">
+                        <label>Sort:</label>
+                        <select id="food-sort">
+                            <option value="default">Default</option>
+                            <option value="price-asc">Price ↑</option>
+                            <option value="price-desc">Price ↓</option>
+                            <option value="rating">Top Rated</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="food-grid" id="food-grid"></div>
+                <div id="no-food-results" class="no-results" style="display:none;">
+                    <i class="fa-solid fa-utensils"></i>
+                    <p>No dishes found. Try a different search or category.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESTAURANT BANNER -->
+        <section class="restaurant-banner">
+            <div class="rb-bg" style="background-image:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=70')"></div>
+            <div class="rb-overlay"></div>
+            <div class="container">
+                <div class="rb-content">
+                    <span class="section-label light">Fine Dining Experience</span>
+                    <h2>Reserve Your Table at The Grand Restaurant</h2>
+                    <p>Open daily for breakfast, lunch, and dinner. Our award-winning restaurant offers an unforgettable dining experience.</p>
+                    <div class="rb-hours">
+                        <div class="rb-hour"><i class="fa-solid fa-sun"></i><span>Breakfast</span><strong>7:00 – 10:30 AM</strong></div>
+                        <div class="rb-hour"><i class="fa-solid fa-cloud-sun"></i><span>Lunch</span><strong>12:00 – 3:00 PM</strong></div>
+                        <div class="rb-hour"><i class="fa-solid fa-moon"></i><span>Dinner</span><strong>7:00 – 11:00 PM</strong></div>
+                    </div>
+                    <a href="index.html#contact" class="btn-primary">Reserve a Table</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ORDER MODAL -->
+    <div id="order-modal" class="food-modal-overlay" role="dialog" aria-modal="true">
+        <div class="food-modal-box">
+            <button class="food-modal-close" id="close-order-modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="food-modal-header">
+                <div class="food-modal-header-img" id="modal-header-img"></div>
+                <div class="food-modal-header-overlay"><h3>Place Your Order</h3><p>Delivered in 20–30 minutes</p></div>
+            </div>
+            <div class="order-item-preview" id="order-item-preview"></div>
+            <form id="food-order-form" novalidate>
+                <input type="hidden" id="order-food-id">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Customer Name</label>
+                        <input type="text" id="order-name" placeholder="e.g. Ahmed Khan" required>
+                        <span class="field-error" id="err-name"></span>
+                    </div>
+                    <div class="form-group">
+                        <label>Room Number</label>
+                        <input type="text" id="order-room" placeholder="e.g. 204" required>
+                        <span class="field-error" id="err-room"></span>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" id="order-email" placeholder="e.g. ahmed@gmail.com" required>
+                        <span class="field-error" id="err-email"></span>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" id="order-phone" placeholder="e.g. +92 300 1234567" required>
+                        <span class="field-error" id="err-phone"></span>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Quantity</label>
+                        <div class="qty-control">
+                            <button type="button" class="qty-btn" id="qty-minus"><i class="fa-solid fa-minus"></i></button>
+                            <input type="number" id="order-qty" value="1" min="1" max="20" readonly>
+                            <button type="button" class="qty-btn" id="qty-plus"><i class="fa-solid fa-plus"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Payment Method</label>
+                    <div class="payment-options">
+                        <label class="payment-opt"><input type="radio" name="payment" value="Room Charge" checked><span>Charge to Room</span></label>
+                        <label class="payment-opt"><input type="radio" name="payment" value="Credit Card"><span>Credit Card</span></label>
+                        <label class="payment-opt"><input type="radio" name="payment" value="Cash"><span>Cash</span></label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Special Notes <small>(optional)</small></label>
+                    <textarea id="order-notes" rows="2" placeholder="Allergies, preferences…"></textarea>
+                </div>
+                <div class="order-price-summary">
+                    <div class="ops-row"><span>Item Price</span><span id="ops-unit-price">$0</span></div>
+                    <div class="ops-row"><span>Quantity</span><span id="ops-qty">×1</span></div>
+                    <div class="ops-row ops-total"><span>Total</span><span id="ops-total">$0</span></div>
+                </div>
+                <button type="submit" class="btn-primary w-100 food-submit-btn">
+                    <i class="fa-solid fa-bell-concierge"></i> Confirm Order
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- SUCCESS MODAL -->
+    <div id="order-success-modal" class="food-modal-overlay" style="display:none;">
+        <div class="success-modal-box">
+            <div class="success-checkmark">
+                <svg viewBox="0 0 52 52" class="checkmark-svg">
+                    <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+                    <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                </svg>
+            </div>
+            <h2>Order Placed!</h2>
+            <p>Your order is being prepared by our kitchen team.</p>
+            <div class="success-details" id="success-details"></div>
+            <p style="font-size:0.85rem;color:var(--text-light);margin-top:0.5rem;"><i class="fa-solid fa-clock"></i> Estimated delivery: <strong>20–30 minutes</strong></p>
+            <button class="btn-primary w-100" id="close-success-btn" style="margin-top:1.5rem;">Continue Browsing</button>
+        </div>
+    </div>
+
+    <!-- CART SIDEBAR -->
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-sidebar-header">
+            <h3><i class="fa-solid fa-bag-shopping"></i> Your Cart</h3>
+            <button class="icon-btn" id="cart-close-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <div class="cart-empty" id="cart-empty" style="display:flex;flex-direction:column;align-items:center;padding:3rem 1rem;color:var(--text-light);">
+                <i class="fa-solid fa-bag-shopping" style="font-size:2.5rem;margin-bottom:1rem;opacity:0.3;"></i>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cart-footer" style="display:none;">
+            <div class="cart-total-row"><span>Total</span><strong id="cart-total">$0</strong></div>
+            <button class="btn-primary w-100" id="cart-checkout-btn"><i class="fa-solid fa-bell-concierge"></i> Checkout</button>
+        </div>
+    </div>
+    <div class="cart-backdrop" id="cart-backdrop"></div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">LUXE.</div>
+                    <p>Experience the pinnacle of luxury and comfort. Your extraordinary journey begins here.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#rooms">Rooms</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="food.html">Dining</a></li>
+                        <li><a href="index.html#booking">Booking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe for exclusive offers and updates.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault();this.reset();">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 Luxe Hotel. All Rights Reserved.</p></div>
+        </div>
+    </footer>
+
+    <!-- Scripts at bottom -->
+    <!-- EmailJS SDK — loaded first, initialized immediately -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script>
+        // Initialize EmailJS immediately after SDK loads — before DOMContentLoaded
+        (function() {
+            if (typeof emailjs !== 'undefined') {
+                emailjs.init('Qr7KPZXaRPovGy8Nb');
+                console.log('[EmailJS] Initialized successfully.');
+            }
+        })();
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="food.js"></script>
+</body>
+</html>

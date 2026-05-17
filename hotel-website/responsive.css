@@ -1,0 +1,607 @@
+/* ==========================================================================
+   responsive.css — Luxe Hotel
+   Global responsive overrides for ALL pages and ALL breakpoints
+   Import order: loaded AFTER style.css, food.css, team.css, admin.css
+   ========================================================================== */
+
+/* ── Disable custom cursor on touch devices ─────────────────── */
+@media (pointer: coarse) {
+    * { cursor: auto !important; }
+    .cursor-dot, .cursor-outline { display: none !important; }
+}
+
+/* ==========================================================================
+   BASE MOBILE FIXES (applies to all screens ≤ 1024px)
+   ========================================================================== */
+@media (max-width: 1024px) {
+
+    /* Container padding */
+    .container { padding: 0 1.5rem; }
+
+    /* Section padding */
+    .section { padding: 4rem 0; }
+
+    /* Header nav gap */
+    nav .nav-links { gap: 1.2rem; }
+    nav .nav-links a { font-size: 0.8rem; }
+
+    /* Hero */
+    .hero h1 { font-size: 3.2rem; }
+
+    /* About */
+    .about-grid { gap: 2.5rem; }
+
+    /* Rooms */
+    .room-grid { grid-template-columns: repeat(2, 1fr); }
+
+    /* Gallery */
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    .gallery-large { grid-row: span 1; }
+    .gallery-wide  { grid-column: span 1; }
+
+    /* Footer */
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+
+    /* Dashboard grid */
+    .dashboard-grid { grid-template-columns: 1fr; }
+}
+
+/* ==========================================================================
+   TABLET (≤ 992px)
+   ========================================================================== */
+@media (max-width: 992px) {
+
+    /* ── Global ── */
+    .container { padding: 0 1.25rem; }
+    .section { padding: 3.5rem 0; }
+    .section-title { font-size: 2rem; }
+
+    /* ── Header ── */
+    header { padding: 1rem 1.25rem; }
+    header.scrolled { padding: 0.75rem 1.25rem; }
+
+    .mobile-menu-btn { display: block !important; }
+
+    nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: min(300px, 85vw);
+        height: 100vh;
+        background-color: var(--card-bg);
+        padding: 5rem 2rem 2rem;
+        box-shadow: -5px 0 20px rgba(0,0,0,0.15);
+        transition: right 0.35s cubic-bezier(0.4,0,0.2,1);
+        z-index: 999;
+        overflow-y: auto;
+    }
+
+    nav.active { right: 0; }
+
+    nav .nav-links {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    nav .nav-links li { border-bottom: 1px solid var(--border-color); }
+
+    nav .nav-links a {
+        display: block;
+        padding: 0.9rem 0;
+        font-size: 0.95rem;
+    }
+
+    .header-actions { gap: 0.75rem; }
+    .header-actions .btn-outline { display: none; }
+
+    /* ── Hero ── */
+    .hero h1 { font-size: 2.8rem; }
+    .hero p  { font-size: 1rem; }
+    .hero-stats {
+        flex-wrap: wrap;
+        gap: 1rem;
+        padding: 0.85rem 1.5rem;
+        border-radius: 16px;
+    }
+
+    /* ── About ── */
+    .about-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .about-images { height: 320px; }
+    .about-images .main-img { width: 85%; height: 260px; }
+    .about-images .sub-img  { width: 55%; height: 200px; }
+
+    /* ── Experience Banner ── */
+    .experience-banner { padding: 5rem 0; }
+    .experience-content h2 { font-size: 2rem; }
+
+    /* ── Rooms ── */
+    .room-grid { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+
+    /* ── Services ── */
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+
+    /* ── Spa ── */
+    .spa-banner-inner { grid-template-columns: 1fr; gap: 2rem; }
+    .spa-img-col { grid-template-columns: 1fr 1fr; }
+    .spa-img-col img:first-child { margin-top: 0; }
+
+    /* ── Booking ── */
+    .booking-wrapper { grid-template-columns: 1fr; gap: 2rem; }
+    .booking-form-container { padding: 2rem; }
+
+    /* ── Gallery ── */
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 200px; }
+
+    /* ── Reviews ── */
+    .reviews-slider { grid-template-columns: 1fr; }
+
+    /* ── Contact ── */
+    .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+
+    /* ── Footer ── */
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+
+    /* ── Admin ── */
+    /* Admin responsive handled in admin.css */
+}
+
+/* ==========================================================================
+   MOBILE LARGE (≤ 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+
+    /* ── Global ── */
+    .container { padding: 0 1rem; }
+    .section { padding: 3rem 0; }
+    .section-title { font-size: 1.75rem; margin-bottom: 2rem; }
+
+    /* ── Hero ── */
+    .hero { padding: 0 1rem; min-height: 100svh; }
+    .hero h1 { font-size: 2.2rem; line-height: 1.2; }
+    .hero p  { font-size: 0.95rem; }
+    .hero-tagline { font-size: 0.75rem; letter-spacing: 3px; }
+    .hero-buttons { flex-direction: column; align-items: center; gap: 0.75rem; }
+    .hero-buttons .btn-primary,
+    .hero-buttons .btn-secondary { width: 100%; max-width: 280px; text-align: center; }
+    .hero-stats {
+        flex-direction: column;
+        gap: 0.75rem;
+        padding: 1.25rem;
+        border-radius: 12px;
+        width: 100%;
+        max-width: 280px;
+        margin: 0 auto;
+    }
+    .hero-stat-divider { width: 40px; height: 1px; }
+    .hero-scroll-indicator { display: none; }
+
+    /* ── About ── */
+    .about-images { height: 280px; }
+    .about-images .main-img { width: 80%; height: 220px; }
+    .about-images .sub-img  { width: 55%; height: 170px; border-width: 5px; }
+    .about-badge { width: 80px; height: 80px; }
+    .badge-num { font-size: 1.3rem; }
+    .about-awards { gap: 1rem; }
+
+    /* ── Experience Banner ── */
+    .experience-banner { padding: 4rem 0; }
+    .experience-content h2 { font-size: 1.7rem; }
+    .experience-content p  { font-size: 0.95rem; }
+
+    /* ── Rooms ── */
+    .room-grid { grid-template-columns: 1fr; gap: 1.25rem; }
+    .room-img-wrap { height: 220px; }
+    .room-info-top { flex-direction: column; gap: 0.25rem; }
+
+    /* ── Services ── */
+    .services-grid { grid-template-columns: 1fr; }
+    .service-img-wrap { height: 180px; }
+
+    /* ── Spa ── */
+    .spa-banner { padding: 3rem 0; }
+    .spa-img-col { grid-template-columns: 1fr; }
+    .spa-img-col img { height: 200px; }
+    .spa-text-col h2 { font-size: 1.7rem; }
+
+    /* ── Booking ── */
+    .booking-section .section { padding: 3rem 0; }
+    .booking-form-container { padding: 1.5rem; border-radius: 12px; }
+    .form-row { flex-direction: column; gap: 0; }
+
+    /* ── Gallery ── */
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 160px; gap: 0.75rem; }
+
+    /* ── Reviews ── */
+    .review-card { padding: 1.5rem; }
+    .testimonial { font-size: 0.9rem; }
+
+    /* ── Contact ── */
+    .contact-img-wrap { height: 200px; }
+    .contact-form-body { padding: 1.5rem; }
+    .contact-form-header { height: 140px; }
+    .contact-form-header-overlay h3 { font-size: 1.4rem; }
+
+    /* ── Footer ── */
+    .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+    footer { padding: 3rem 0 1.5rem; }
+    .newsletter-form { flex-direction: column; gap: 0.5rem; }
+    .newsletter-form input { border-radius: 4px; }
+    .newsletter-form button { border-radius: 4px; padding: 0.75rem; }
+
+    /* ── Admin ── */
+    /* Admin responsive handled in admin.css */
+
+    /* ── Food page ── */
+    .food-filter-bar { flex-direction: column; align-items: stretch; }
+    .food-category-btns { overflow-x: auto; flex-wrap: nowrap; padding-bottom: 4px; -webkit-overflow-scrolling: touch; }
+    .food-hero-stats { flex-direction: column; gap: 0.75rem; padding: 1.25rem; }
+    .fhs-div { width: 40px; height: 1px; }
+    .rb-content h2 { font-size: 1.8rem; }
+    .rb-hours { gap: 0.75rem; }
+    .rb-hour { min-width: 90px; padding: 0.75rem; }
+    .cart-sidebar { width: 100%; right: -100%; }
+    .payment-options { flex-direction: column; }
+    .food-modal-box { max-height: 95vh; border-radius: 12px 12px 0 0; }
+    .food-modal-overlay { align-items: flex-end; padding: 0; }
+
+    /* ── Team page ── */
+    .team-hero-title { font-size: 2.2rem; }
+    .team-hero-stats { flex-direction: column; gap: 1rem; padding: 1.5rem; }
+    .ths-div { width: 40px; height: 1px; }
+    .team-filter-bar { flex-direction: column; align-items: stretch; }
+    .team-filter-btns { overflow-x: auto; flex-wrap: nowrap; -webkit-overflow-scrolling: touch; }
+    .team-grid { grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+    .join-team-content h2 { font-size: 1.8rem; }
+    .join-team-section { padding: 5rem 0; }
+
+    /* ── Login page ── */
+    .login-image-side { display: none; }
+    .login-form-side { width: 100vw; padding: 1.5rem; }
+    .login-body { overflow: auto; }
+    .login-form-wrapper { max-width: 100%; }
+    .login-header h2 { font-size: 1.7rem; }
+}
+
+/* ==========================================================================
+   MOBILE MEDIUM (≤ 576px)
+   ========================================================================== */
+@media (max-width: 576px) {
+
+    /* ── Global ── */
+    .container { padding: 0 0.875rem; }
+    .section { padding: 2.5rem 0; }
+    .section-title { font-size: 1.6rem; }
+
+    /* ── Hero ── */
+    .hero h1 { font-size: 1.9rem; }
+    .hero-tagline { display: none; }
+
+    /* ── Rooms ── */
+    .room-grid { grid-template-columns: 1fr; }
+
+    /* ── Gallery ── */
+    .gallery-grid { grid-template-columns: 1fr; grid-auto-rows: 200px; }
+
+    /* ── Reviews ── */
+    .reviews-slider { grid-template-columns: 1fr; }
+
+    /* ── Booking form ── */
+    .booking-form-container { padding: 1.25rem; }
+
+    /* ── Footer ── */
+    .social-links { gap: 0.75rem; }
+
+    /* ── Admin ── */
+    .stats-grid { grid-template-columns: 1fr; }
+    .data-table th, .data-table td { padding: 0.75rem 0.5rem; font-size: 0.8rem; }
+
+    /* ── Food ── */
+    .food-grid { grid-template-columns: 1fr; }
+    .food-img-wrap { height: 200px; }
+    .success-modal-box { padding: 1.75rem 1rem; }
+    #food-order-form { padding: 1rem; }
+    .order-item-preview { padding: 0.75rem 1rem; }
+
+    /* ── Team ── */
+    .team-grid { grid-template-columns: 1fr; }
+    .team-hero-title { font-size: 1.9rem; }
+    .team-card-img-wrap { height: 260px; }
+    .profile-modal-overlay { padding: 0; align-items: flex-end; }
+    .profile-modal-box { border-radius: 20px 20px 0 0; max-height: 92vh; }
+    .modal-profile-header { flex-direction: column; align-items: center; text-align: center; padding: 1.5rem; }
+    .modal-profile-body { padding: 1.25rem; }
+    .modal-stats { grid-template-columns: repeat(2, 1fr); }
+    .modal-social-row { flex-wrap: wrap; }
+    .modal-contact-btn { margin-left: 0; width: 100%; justify-content: center; }
+}
+
+/* ==========================================================================
+   MOBILE SMALL (≤ 425px)
+   ========================================================================== */
+@media (max-width: 425px) {
+
+    /* ── Global ── */
+    .container { padding: 0 0.75rem; }
+    .section-title { font-size: 1.45rem; }
+    .btn-primary, .btn-secondary, .btn-outline { padding: 0.7rem 1.5rem; font-size: 0.85rem; }
+
+    /* ── Hero ── */
+    .hero h1 { font-size: 1.7rem; }
+    .hero p  { font-size: 0.88rem; }
+
+    /* ── About ── */
+    .about-images { height: 240px; }
+    .about-images .main-img { height: 190px; }
+    .about-images .sub-img  { height: 150px; }
+
+    /* ── Booking ── */
+    .booking-form-container { padding: 1rem; }
+
+    /* ── Admin ── */
+    .admin-topbar { padding: 0 0.75rem; }
+    .admin-content { padding: 0.75rem; }
+    .stat-card { flex-direction: column; text-align: center; gap: 0.75rem; }
+
+    /* ── Food ── */
+    .food-hero-title { font-size: 1.8rem; }
+    .food-hero-sub { font-size: 0.9rem; }
+    .food-hero-btns { flex-direction: column; align-items: center; }
+    .food-hero-btns .btn-primary,
+    .food-hero-btns .btn-secondary { width: 100%; max-width: 260px; }
+
+    /* ── Team ── */
+    .team-hero-title { font-size: 1.7rem; }
+    .team-hero-sub { font-size: 0.9rem; }
+}
+
+/* ==========================================================================
+   MOBILE EXTRA SMALL (≤ 375px)
+   ========================================================================== */
+@media (max-width: 375px) {
+
+    .hero h1 { font-size: 1.55rem; }
+    .section-title { font-size: 1.35rem; }
+    .logo { font-size: 1.6rem; }
+    .food-hero-title { font-size: 1.6rem; }
+    .team-hero-title { font-size: 1.55rem; }
+    .rb-content h2 { font-size: 1.5rem; }
+    .join-team-content h2 { font-size: 1.5rem; }
+    .experience-content h2 { font-size: 1.5rem; }
+    .stats-grid { grid-template-columns: 1fr; }
+}
+
+/* ==========================================================================
+   MOBILE MINIMUM (≤ 320px)
+   ========================================================================== */
+@media (max-width: 320px) {
+
+    .container { padding: 0 0.625rem; }
+    .hero h1 { font-size: 1.4rem; }
+    .section-title { font-size: 1.25rem; }
+    .logo { font-size: 1.4rem; }
+    .btn-primary, .btn-secondary, .btn-outline { padding: 0.6rem 1.2rem; font-size: 0.8rem; }
+    .food-hero-title { font-size: 1.4rem; }
+    .team-hero-title { font-size: 1.4rem; }
+    .booking-form-container { padding: 0.875rem; }
+    .admin-content { padding: 0.625rem; }
+}
+
+/* ==========================================================================
+   LARGE DESKTOP (≥ 1440px)
+   ========================================================================== */
+@media (min-width: 1440px) {
+    .container { max-width: 1320px; }
+    .hero h1 { font-size: 5.5rem; }
+    .section-title { font-size: 3rem; }
+    .room-grid { grid-template-columns: repeat(4, 1fr); }
+    .services-grid { grid-template-columns: repeat(3, 1fr); }
+    .team-grid { grid-template-columns: repeat(3, 1fr); }
+    .food-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* ==========================================================================
+   UTILITY — prevent horizontal overflow globally
+   ========================================================================== */
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Smooth scrolling on iOS */
+html {
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Better tap targets on mobile */
+@media (max-width: 768px) {
+    button, a, input, select, textarea {
+        min-height: 44px;
+    }
+    .filter-btn, .btn-sm { min-height: 36px; }
+    .qty-btn { min-height: 40px; }
+}
+
+/* Fix iOS input zoom */
+@media (max-width: 768px) {
+    input, select, textarea {
+        font-size: 16px !important;
+    }
+}
+
+/* Table horizontal scroll on mobile */
+.table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* Prevent text overflow */
+h1, h2, h3, h4, h5, h6 {
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+
+/* ==========================================================================
+   MOBILE NAV OVERLAY BACKDROP
+   ========================================================================== */
+.nav-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 998;
+    backdrop-filter: blur(2px);
+}
+
+.nav-overlay.active { display: block; }
+
+/* ==========================================================================
+   ADMIN BODY — allow scroll on mobile
+   ========================================================================== */
+@media (max-width: 992px) {
+    .admin-body { overflow: auto; }
+    .admin-layout { height: auto; min-height: 100vh; flex-direction: column; }
+    .admin-main { overflow: visible; }
+    .admin-content { overflow: visible; }
+
+    /* Sidebar overlay backdrop */
+    .sidebar-overlay {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.5);
+        z-index: 150;
+        backdrop-filter: blur(2px);
+    }
+    .sidebar-overlay.active { display: block; }
+}
+
+/* ==========================================================================
+   FOOD MODAL — bottom sheet on mobile
+   ========================================================================== */
+@media (max-width: 768px) {
+    .food-modal-overlay {
+        align-items: flex-end;
+        padding: 0;
+    }
+    .food-modal-box {
+        border-radius: 20px 20px 0 0;
+        max-height: 92vh;
+        width: 100%;
+        max-width: 100%;
+    }
+    /* Success modal stays centered */
+    #order-success-modal {
+        align-items: center;
+        padding: 1rem;
+    }
+    #order-success-modal .success-modal-box {
+        border-radius: 16px;
+        max-width: 100%;
+    }
+}
+
+/* ==========================================================================
+   PROFILE MODAL — bottom sheet on mobile
+   ========================================================================== */
+@media (max-width: 576px) {
+    .profile-modal-overlay {
+        align-items: flex-end;
+        padding: 0;
+    }
+    .profile-modal-box {
+        border-radius: 20px 20px 0 0;
+        max-height: 92vh;
+        max-width: 100%;
+    }
+}
+
+/* ==========================================================================
+   HERO SECTION — fix 100vh on iOS Safari
+   ========================================================================== */
+.hero,
+.team-hero,
+.food-hero {
+    min-height: 100svh; /* svh = small viewport height, fixes iOS Safari */
+}
+
+@supports not (height: 100svh) {
+    .hero,
+    .team-hero,
+    .food-hero {
+        min-height: -webkit-fill-available;
+    }
+}
+
+/* ==========================================================================
+   GALLERY — fix overflow on small screens
+   ========================================================================== */
+@media (max-width: 480px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 220px;
+    }
+    .gallery-large, .gallery-wide {
+        grid-row: span 1;
+        grid-column: span 1;
+    }
+}
+
+/* ==========================================================================
+   BOOKING FORM — fix date inputs on mobile
+   ========================================================================== */
+@media (max-width: 768px) {
+    input[type="date"] {
+        -webkit-appearance: none;
+        appearance: none;
+        font-size: 16px;
+    }
+    .booking-price-preview {
+        flex-direction: column;
+        gap: 0.25rem;
+        text-align: center;
+    }
+}
+
+/* ==========================================================================
+   ADMIN TABLE — horizontal scroll with sticky first column
+   ========================================================================== */
+@media (max-width: 768px) {
+    .data-table {
+        min-width: 600px;
+    }
+    .data-table th:first-child,
+    .data-table td:first-child {
+        position: sticky;
+        left: 0;
+        background: var(--card-bg);
+        z-index: 1;
+    }
+}
+
+/* ==========================================================================
+   TOUCH — remove hover effects on touch devices
+   ========================================================================== */
+@media (hover: none) {
+    .room-card:hover,
+    .service-card:hover,
+    .food-card:hover,
+    .team-card:hover,
+    .review-card:hover {
+        transform: none;
+        box-shadow: var(--shadow-sm);
+    }
+    .room-card:hover .room-img,
+    .service-card:hover .service-img,
+    .food-card:hover .food-img-wrap img,
+    .team-card:hover .team-card-img-wrap img {
+        transform: none;
+    }
+    .team-card-overlay { opacity: 1; background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 60%); }
+    .team-social a, .view-profile-btn { opacity: 1; transform: none; }
+    .room-overlay { opacity: 0; }
+}

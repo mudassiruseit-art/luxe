@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Hotel | Our Team</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="team.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-circle"></div>
+        <div class="loader-text">Loading LUXE...</div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="nav-overlay" id="nav-overlay"></div>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="logo"><a href="index.html" style="color:inherit;text-decoration:none;">LUXE.</a></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#rooms">Rooms</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="index.html#booking">Booking</a></li>
+                <li><a href="index.html#gallery">Gallery</a></li>
+                <li><a href="team.html" class="nav-active">Team</a></li>
+                <li><a href="food.html">Food</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="login.html">Admin</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <button id="theme-toggle" class="icon-btn"><i class="fa-solid fa-moon"></i></button>
+            <a href="login.html" class="btn-outline">Admission Panel</a>
+            <div class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ═══════════════════════════════════════════════
+             HERO SECTION
+        ═══════════════════════════════════════════════ -->
+        <section class="team-hero">
+            <div class="team-hero-slides">
+                <div class="team-hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=2000&q=80')"></div>
+                <div class="team-hero-slide" style="background-image:url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2000&q=80')"></div>
+                <div class="team-hero-slide" style="background-image:url('https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=2000&q=80')"></div>
+            </div>
+            <div class="team-hero-overlay"></div>
+            <div class="team-hero-content">
+                <p class="team-hero-label">Our People</p>
+                <h1 class="team-hero-title">Meet Our Professional<br><span>Hotel Team</span></h1>
+                <p class="team-hero-sub">Behind every extraordinary stay is an extraordinary team. Our dedicated professionals bring passion, expertise, and warmth to every guest interaction — 24 hours a day, 365 days a year.</p>
+                <div class="team-hero-stats">
+                    <div class="ths"><span class="ths-num">120+</span><span class="ths-label">Team Members</span></div>
+                    <div class="ths-div"></div>
+                    <div class="ths"><span class="ths-num">25+</span><span class="ths-label">Years Experience</span></div>
+                    <div class="ths-div"></div>
+                    <div class="ths"><span class="ths-num">15+</span><span class="ths-label">Nationalities</span></div>
+                    <div class="ths-div"></div>
+                    <div class="ths"><span class="ths-num">4.9★</span><span class="ths-label">Staff Rating</span></div>
+                </div>
+            </div>
+            <div class="team-hero-scroll">
+                <span>Scroll Down</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════
+             FILTER & SEARCH BAR
+        ═══════════════════════════════════════════════ -->
+        <section class="team-filter-section">
+            <div class="container">
+                <div class="team-filter-bar">
+                    <div class="team-search-wrap">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="team-search" placeholder="Search team members by name or role…" autocomplete="off">
+                        <button class="search-clear" id="search-clear" style="display:none;"><i class="fa-solid fa-xmark"></i></button>
+                    </div>
+                    <div class="team-filter-btns" id="filter-btns">
+                        <button class="filter-btn active" data-filter="all">All Staff</button>
+                        <button class="filter-btn" data-filter="leadership">Leadership</button>
+                        <button class="filter-btn" data-filter="hospitality">Hospitality</button>
+                        <button class="filter-btn" data-filter="culinary">Culinary</button>
+                        <button class="filter-btn" data-filter="wellness">Wellness</button>
+                        <button class="filter-btn" data-filter="operations">Operations</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════
+             TEAM GRID
+        ═══════════════════════════════════════════════ -->
+        <section class="team-grid-section section">
+            <div class="container">
+                <div class="team-grid" id="team-grid">
+
+                    <!-- CARD 1 -->
+                    <div class="team-card" data-category="leadership" data-id="1">
+                        <div class="team-card-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=500&q=80" alt="James Harrington" loading="lazy">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                                    <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                                <button class="view-profile-btn" data-id="1"><i class="fa-solid fa-user"></i> View Profile</button>
+                            </div>
+                            <span class="team-dept-badge">Leadership</span>
+                        </div>
+                        <div class="team-card-body">
+                            <h3>James Harrington</h3>
+                            <p class="team-role"><i class="fa-solid fa-briefcase"></i> General Manager</p>
+                            <p class="team-desc">20+ years of luxury hospitality leadership. James sets the vision for Luxe Hotel's world-class guest experience and operational excellence.</p>
+                            <div class="team-card-footer">
+                                <span class="team-exp"><i class="fa-solid fa-clock"></i> 20 yrs exp.</span>
+                                <a href="mailto:james@luxehotel.com" class="team-contact-btn"><i class="fa-solid fa-paper-plane"></i> Contact</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 2 -->
+                    <div class="team-card" data-category="leadership" data-id="2">
+                        <div class="team-card-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=500&q=80" alt="Sophia Laurent" loading="lazy">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                                    <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                                <button class="view-profile-btn" data-id="2"><i class="fa-solid fa-user"></i> View Profile</button>
+                            </div>
+                            <span class="team-dept-badge">Leadership</span>
+                        </div>
+                        <div class="team-card-body">
+                            <h3>Sophia Laurent</h3>
+                            <p class="team-role"><i class="fa-solid fa-briefcase"></i> Director of Operations</p>
+                            <p class="team-desc">Sophia ensures seamless daily operations across all departments, maintaining Luxe's 5-star standards with precision and grace.</p>
+                            <div class="team-card-footer">
+                                <span class="team-exp"><i class="fa-solid fa-clock"></i> 15 yrs exp.</span>
+                                <a href="mailto:sophia@luxehotel.com" class="team-contact-btn"><i class="fa-solid fa-paper-plane"></i> Contact</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 3 -->
+                    <div class="team-card" data-category="culinary" data-id="3">
+                        <div class="team-card-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=500&q=80" alt="Marco Rossi" loading="lazy">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                    <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                                <button class="view-profile-btn" data-id="3"><i class="fa-solid fa-user"></i> View Profile</button>
+                            </div>
+                            <span class="team-dept-badge">Culinary</span>
+                        </div>
+                        <div class="team-card-body">
+                            <h3>Marco Rossi</h3>
+                            <p class="team-role"><i class="fa-solid fa-utensils"></i> Executive Chef</p>
+                            <p class="team-desc">Michelin-trained chef with 18 years of experience crafting extraordinary culinary journeys. Specializes in Mediterranean and Continental cuisine.</p>
+                            <div class="team-card-footer">
+                                <span class="team-exp"><i class="fa-solid fa-clock"></i> 18 yrs exp.</span>
+                                <a href="mailto:marco@luxehotel.com" class="team-contact-btn"><i class="fa-solid fa-paper-plane"></i> Contact</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 4 -->
+                    <div class="team-card" data-category="hospitality" data-id="4">
+                        <div class="team-card-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=500&q=80" alt="Aisha Rahman" loading="lazy">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                                    <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                                <button class="view-profile-btn" data-id="4"><i class="fa-solid fa-user"></i> View Profile</button>
+                            </div>
+                            <span class="team-dept-badge">Hospitality</span>
+                        </div>
+                        <div class="team-card-body">
+                            <h3>Aisha Rahman</h3>
+                            <p class="team-role"><i class="fa-solid fa-concierge-bell"></i> Head Concierge</p>
+                            <p class="team-desc">Aisha's encyclopedic knowledge of Peshawar and passion for service makes every guest feel truly at home from the moment they arrive.</p>
+                            <div class="team-card-footer">
+                                <span class="team-exp"><i class="fa-solid fa-clock"></i> 10 yrs exp.</span>
+                                <a href="mailto:aisha@luxehotel.com" class="team-contact-btn"><i class="fa-solid fa-paper-plane"></i> Contact</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 5 -->
+                    <div class="team-card" data-category="wellness" data-id="5">
+                        <div class="team-card-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=500&q=80" alt="Elena Vasquez" loading="lazy">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                    <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                                <button class="view-profile-btn" data-id="5"><i class="fa-solid fa-user"></i> View Profile</button>
+                            </div>
+                            <span class="team-dept-badge">Wellness</span>
+                        </div>
+                        <div class="team-card-body">
+                            <h3>Elena Vasquez</h3>
+                            <p class="team-role"><i class="fa-solid fa-spa"></i> Spa Director</p>
+                            <p class="team-desc">Certified wellness expert with 12 years designing transformative spa programs. Elena's treatments have earned international recognition.</p>
+                            <div class="team-card-footer">
+                                <span class="team-exp"><i class="fa-solid fa-clock"></i> 12 yrs exp.</span>
+                                <a href="mailto:elena@luxehotel.com" class="team-contact-btn"><i class="fa-solid fa-paper-plane"></i> Contact</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 6 -->
+                    <div class="team-card" data-category="operations" data-id="6">
+                        <div class="team-card-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=80" alt="David Kim" loading="lazy">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                                    <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                                <button class="view-profile-btn" data-id="6"><i class="fa-solid fa-user"></i> View Profile</button>
+                            </div>
+                            <span class="team-dept-badge">Operations</span>
+                        </div>
+                        <div class="team-card-body">
+                            <h3>David Kim</h3>
+                            <p class="team-role"><i class="fa-solid fa-shield-halved"></i> Chief of Security</p>
+                            <p class="team-desc">David leads our 24/7 security operations ensuring every guest and staff member feels completely safe throughout their stay.</p>
+                            <div class="team-card-footer">
+                                <span class="team-exp"><i class="fa-solid fa-clock"></i> 14 yrs exp.</span>
+                                <a href="mailto:david@luxehotel.com" class="team-contact-btn"><i class="fa-solid fa-paper-plane"></i> Contact</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 7 -->
+                    <div class="team-card" data-category="hospitality" data-id="7">
+                        <div class="team-card-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=80" alt="Sarah Mitchell" loading="lazy">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                    <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                                <button class="view-profile-btn" data-id="7"><i class="fa-solid fa-user"></i> View Profile</button>
+                            </div>
+                            <span class="team-dept-badge">Hospitality</span>
+                        </div>
+                        <div class="team-card-body">
+                            <h3>Sarah Mitchell</h3>
+                            <p class="team-role"><i class="fa-solid fa-star"></i> Guest Relations Manager</p>
+                            <p class="team-desc">Sarah specializes in creating personalized experiences that turn first-time visitors into lifelong guests of Luxe Hotel.</p>
+                            <div class="team-card-footer">
+                                <span class="team-exp"><i class="fa-solid fa-clock"></i> 8 yrs exp.</span>
+                                <a href="mailto:sarah@luxehotel.com" class="team-contact-btn"><i class="fa-solid fa-paper-plane"></i> Contact</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 8 -->
+                    <div class="team-card" data-category="culinary" data-id="8">
+                        <div class="team-card-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1566554273541-37a9ca77b91f?auto=format&fit=crop&w=500&q=80" alt="Yuki Tanaka" loading="lazy">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                                    <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                                <button class="view-profile-btn" data-id="8"><i class="fa-solid fa-user"></i> View Profile</button>
+                            </div>
+                            <span class="team-dept-badge">Culinary</span>
+                        </div>
+                        <div class="team-card-body">
+                            <h3>Yuki Tanaka</h3>
+                            <p class="team-role"><i class="fa-solid fa-cake-candles"></i> Pastry Chef</p>
+                            <p class="team-desc">Award-winning pastry artist whose desserts have been featured in international culinary magazines and television programs.</p>
+                            <div class="team-card-footer">
+                                <span class="team-exp"><i class="fa-solid fa-clock"></i> 11 yrs exp.</span>
+                                <a href="mailto:yuki@luxehotel.com" class="team-contact-btn"><i class="fa-solid fa-paper-plane"></i> Contact</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 9 -->
+                    <div class="team-card" data-category="operations" data-id="9">
+                        <div class="team-card-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80" alt="Omar Hassan" loading="lazy">
+                            <div class="team-card-overlay">
+                                <div class="team-social">
+                                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                                    <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                                </div>
+                                <button class="view-profile-btn" data-id="9"><i class="fa-solid fa-user"></i> View Profile</button>
+                            </div>
+                            <span class="team-dept-badge">Operations</span>
+                        </div>
+                        <div class="team-card-body">
+                            <h3>Omar Hassan</h3>
+                            <p class="team-role"><i class="fa-solid fa-car"></i> Valet & Transport Manager</p>
+                            <p class="team-desc">Omar manages our fleet and valet services, ensuring smooth, elegant arrivals and departures for every valued guest.</p>
+                            <div class="team-card-footer">
+                                <span class="team-exp"><i class="fa-solid fa-clock"></i> 9 yrs exp.</span>
+                                <a href="mailto:omar@luxehotel.com" class="team-contact-btn"><i class="fa-solid fa-paper-plane"></i> Contact</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- No Results -->
+                <div id="no-results" class="no-results" style="display:none;">
+                    <i class="fa-solid fa-users-slash"></i>
+                    <p>No team members found. Try a different search or filter.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════════
+             JOIN OUR TEAM CTA BANNER
+        ═══════════════════════════════════════════════ -->
+        <section class="join-team-section">
+            <div class="join-team-bg" style="background-image:url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1600&q=80')"></div>
+            <div class="join-team-overlay"></div>
+            <div class="container">
+                <div class="join-team-content">
+                    <span class="section-label light">Careers at Luxe</span>
+                    <h2>Join Our World-Class Team</h2>
+                    <p>We are always looking for passionate, talented individuals who share our commitment to exceptional hospitality. Be part of something truly extraordinary.</p>
+                    <div class="join-btns">
+                        <a href="index.html#contact" class="btn-primary">Apply Now</a>
+                        <a href="index.html#about" class="btn-secondary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ═══════════════════════════════════════════════
+         PROFILE MODAL
+    ═══════════════════════════════════════════════ -->
+    <div id="profile-modal" class="profile-modal-overlay" role="dialog" aria-modal="true" aria-label="Staff Profile">
+        <div class="profile-modal-box">
+            <button class="profile-modal-close" id="close-profile-modal" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+            <div id="profile-modal-content"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">LUXE.</div>
+                    <p>Experience the pinnacle of luxury and comfort. Your extraordinary journey begins here.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#rooms">Rooms</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="team.html">Our Team</a></li>
+                        <li><a href="food.html">Food</a></li>
+                        <li><a href="index.html#booking">Booking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe for exclusive offers and updates.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault();this.reset();">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Luxe Hotel. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="team.js"></script>
+</body>
+</html>

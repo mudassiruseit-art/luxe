@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Hotel | Premium Stay</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-circle"></div>
+        <div class="loader-text">Loading LUXE...</div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="nav-overlay" id="nav-overlay"></div>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="logo">LUXE.</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#booking">Booking</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="team.html">Team</a></li>
+                <li><a href="food.html">Food</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="login.html">Admin</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <button id="theme-toggle" class="icon-btn"><i class="fa-solid fa-moon"></i></button>
+            <a href="login.html" class="btn-outline">Admission Panel</a>
+            <div class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home Page / Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg-slider">
+                <div class="hero-slide active"
+                    style="background-image: url('https://images.unsplash.com/photo-1542314831-c6a4d14d8859?q=80&w=2000&auto=format&fit=crop')">
+                </div>
+                <div class="hero-slide"
+                    style="background-image: url('https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?q=80&w=2000&auto=format&fit=crop')">
+                </div>
+                <div class="hero-slide"
+                    style="background-image: url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?q=80&w=2000&auto=format&fit=crop')">
+                </div>
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <p class="hero-tagline gsap-reveal">Welcome to Luxe Hotel</p>
+                <h1 class="gsap-reveal">Experience Ultimate <br><span>Luxury & Comfort</span></h1>
+                <p class="gsap-reveal-delay">Your perfect gateway to an unforgettable stay. Discover world-class
+                    amenities and breathtaking views.</p>
+                <div class="hero-buttons gsap-reveal-delay-2">
+                    <a href="#booking" class="btn-primary">Book Now</a>
+                    <a href="#rooms" class="btn-secondary">Explore Rooms</a>
+                </div>
+                <div class="hero-stats gsap-reveal-delay-2">
+                    <div class="hero-stat"><span class="stat-num">25+</span><span class="stat-label">Years of
+                            Excellence</span></div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat"><span class="stat-num">150+</span><span class="stat-label">Luxury
+                            Rooms</span></div>
+                    <div class="hero-stat-divider"></div>
+                    <div class="hero-stat"><span class="stat-num">4.9★</span><span class="stat-label">Guest
+                            Rating</span></div>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator">
+                <span>Scroll Down</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <span class="section-label">About Us</span>
+                        <h2 class="section-title">Our History</h2>
+                        <p>Founded in 1999, Luxe Hotel has been the premier destination for luxury seekers. We blend
+                            modern elegance with timeless charm to create an experience unlike any other.</p>
+
+                        <h3 class="subsection-title">Mission & Vision</h3>
+                        <p>To provide unparalleled hospitality, ensuring every guest experiences the highest standard of
+                            comfort and personalized service that exceeds expectations.</p>
+
+                        <h3 class="subsection-title">Our Staff</h3>
+                        <p>Our dedicated team of professionals is committed to making your stay extraordinary. From our
+                            master chefs to our concierge, we are here for you 24/7.</p>
+
+                        <div class="about-awards">
+                            <div class="award-item">
+                                <i class="fa-solid fa-award"></i>
+                                <span>5-Star Rated</span>
+                            </div>
+                            <div class="award-item">
+                                <i class="fa-solid fa-trophy"></i>
+                                <span>Best Luxury Hotel 2025</span>
+                            </div>
+                            <div class="award-item">
+                                <i class="fa-solid fa-leaf"></i>
+                                <span>Eco-Certified</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-images">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80"
+                            alt="Hotel Lobby Interior" class="main-img">
+                        <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=600&q=80"
+                            alt="Hotel Reception Staff" class="sub-img">
+                        <div class="about-badge">
+                            <span class="badge-num">25+</span>
+                            <span class="badge-text">Years of Excellence</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lobby / Experience Banner Section -->
+        <section class="experience-banner">
+            <div class="experience-overlay"></div>
+            <div class="container">
+                <div class="experience-content">
+                    <span class="section-label light">The Luxe Experience</span>
+                    <h2>Where Every Detail Tells a Story of Luxury</h2>
+                    <p>From the moment you step into our grand lobby to the last goodbye, every interaction is crafted
+                        to perfection.</p>
+                    <a href="#booking" class="btn-primary">Reserve Your Stay</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rooms Page Section -->
+        <section id="rooms" class="section alt-bg">
+            <div class="container">
+                <span class="section-label">Accommodations</span>
+                <h2 class="section-title text-center">Our Rooms & Suites</h2>
+                <div class="room-grid">
+                    <!-- Single Room -->
+                    <div class="room-card">
+                        <div class="room-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=700&q=80"
+                                alt="Single Room" class="room-img">
+                            <div class="room-overlay">
+                                <a href="#booking" class="btn-primary">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="room-info">
+                            <div class="room-info-top">
+                                <h3>Single Room</h3>
+                                <p class="price">$120 <span>/ night</span></p>
+                            </div>
+                            <ul class="features">
+                                <li><i class="fa-solid fa-bed"></i> 1 Single Bed</li>
+                                <li><i class="fa-solid fa-wifi"></i> Free WiFi</li>
+                                <li><i class="fa-solid fa-tv"></i> Smart TV</li>
+                                <li><i class="fa-solid fa-snowflake"></i> Air Conditioning</li>
+                            </ul>
+                            <a href="#booking" class="btn-outline w-100">Select Room</a>
+                        </div>
+                    </div>
+                    <!-- Double Room -->
+                    <div class="room-card">
+                        <div class="room-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=700&q=80"
+                                alt="Double Room" class="room-img">
+                            <div class="room-overlay">
+                                <a href="#booking" class="btn-primary">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="room-info">
+                            <div class="room-info-top">
+                                <h3>Double Room</h3>
+                                <p class="price">$200 <span>/ night</span></p>
+                            </div>
+                            <ul class="features">
+                                <li><i class="fa-solid fa-bed"></i> 1 Double Bed</li>
+                                <li><i class="fa-solid fa-bath"></i> Bathtub</li>
+                                <li><i class="fa-solid fa-mug-hot"></i> Coffee Maker</li>
+                                <li><i class="fa-solid fa-city"></i> City View</li>
+                            </ul>
+                            <a href="#booking" class="btn-outline w-100">Select Room</a>
+                        </div>
+                    </div>
+                    <!-- Deluxe Room — Most Popular -->
+                    <div class="room-card room-featured">
+                        <div class="room-badge">Most Popular</div>
+                        <div class="room-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=700&q=80"
+                                alt="Deluxe Room" class="room-img">
+                            <div class="room-overlay">
+                                <a href="#booking" class="btn-primary">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="room-info">
+                            <div class="room-info-top">
+                                <h3>Deluxe Room</h3>
+                                <p class="price">$350 <span>/ night</span></p>
+                            </div>
+                            <ul class="features">
+                                <li><i class="fa-solid fa-bed"></i> King Size Bed</li>
+                                <li><i class="fa-solid fa-water"></i> Ocean View</li>
+                                <li><i class="fa-solid fa-wine-glass"></i> Mini Bar</li>
+                                <li><i class="fa-solid fa-spa"></i> Spa Access</li>
+                            </ul>
+                            <a href="#booking" class="btn-primary w-100">Select Room</a>
+                        </div>
+                    </div>
+                    <!-- Suite Room -->
+                    <div class="room-card">
+                        <div class="room-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=700&q=80"
+                                alt="Suite Room" class="room-img">
+                            <div class="room-overlay">
+                                <a href="#booking" class="btn-primary">Book Now</a>
+                            </div>
+                        </div>
+                        <div class="room-info">
+                            <div class="room-info-top">
+                                <h3>Suite Room</h3>
+                                <p class="price">$600 <span>/ night</span></p>
+                            </div>
+                            <ul class="features">
+                                <li><i class="fa-solid fa-couch"></i> Living Area</li>
+                                <li><i class="fa-solid fa-hot-tub-person"></i> Jacuzzi</li>
+                                <li><i class="fa-solid fa-bell-concierge"></i> Butler Service</li>
+                                <li><i class="fa-solid fa-champagne-glasses"></i> Welcome Champagne</li>
+                            </ul>
+                            <a href="#booking" class="btn-outline w-100">Select Room</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Page Section -->
+        <section id="services" class="section">
+            <div class="container">
+                <span class="section-label">What We Offer</span>
+                <h2 class="section-title text-center">Premium Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1563911302283-d2bc129e7570?auto=format&fit=crop&w=600&q=80"
+                                alt="Hotel Lounge" class="service-img" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <i class="fa-solid fa-wifi service-icon"></i>
+                            <h3>Free High-Speed WiFi</h3>
+                            <p>Stay connected with blazing fast internet throughout the hotel premises.</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80"
+                                alt="Gourmet Restaurant" class="service-img" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <i class="fa-solid fa-utensils service-icon"></i>
+                            <h3>Gourmet Restaurant</h3>
+                            <p>Experience culinary delights crafted by our world-renowned executive chefs.</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1582610116397-edb318620f90?auto=format&fit=crop&w=800&q=80"
+                                alt="Infinity Swimming Pool" class="service-img" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <i class="fa-solid fa-water-ladder service-icon"></i>
+                            <h3>Infinity Pool</h3>
+                            <p>Relax and unwind in our temperature-controlled infinity pool with panoramic views.</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=80"
+                                alt="Luxury Spa" class="service-img" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <i class="fa-solid fa-spa service-icon"></i>
+                            <h3>Luxury Spa & Wellness</h3>
+                            <p>Rejuvenate your body and mind with our premium spa treatments and therapies.</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80"
+                                alt="Fitness Gym" class="service-img" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <i class="fa-solid fa-dumbbell service-icon"></i>
+                            <h3>Fitness Gym</h3>
+                            <p>Keep up with your fitness routine in our fully equipped modern gym.</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1621293954908-907159247fc8?auto=format&fit=crop&w=600&q=80"
+                                alt="24/7 Room Service" class="service-img" loading="lazy">
+                        </div>
+                        <div class="service-content">
+                            <i class="fa-solid fa-bell-concierge service-icon"></i>
+                            <h3>24/7 Room Service</h3>
+                            <p>Enjoy meals and services in the comfort of your room at any time.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Spa & Wellness Feature Section -->
+        <section class="spa-banner">
+            <div class="spa-banner-inner">
+                <div class="spa-img-col">
+                    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80"
+                        alt="Spa Treatment" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=800&q=80"
+                        alt="Spa Relaxation" loading="lazy">
+                </div>
+                <div class="spa-text-col">
+                    <span class="section-label">Wellness & Relaxation</span>
+                    <h2>Escape to Our World-Class Spa</h2>
+                    <p>Indulge in a sanctuary of calm. Our spa offers over 30 treatments including hot stone massages,
+                        aromatherapy, facials, and hydrotherapy pools — all designed to restore your inner balance.</p>
+                    <ul class="spa-features">
+                        <li><i class="fa-solid fa-check"></i> Hot Stone Massage</li>
+                        <li><i class="fa-solid fa-check"></i> Aromatherapy Sessions</li>
+                        <li><i class="fa-solid fa-check"></i> Hydrotherapy Pool</li>
+                        <li><i class="fa-solid fa-check"></i> Couples Retreat Packages</li>
+                    </ul>
+                    <a href="#booking" class="btn-primary">Book a Spa Session</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Page Section -->
+        <section id="booking" class="section booking-section">
+            <div class="booking-bg"
+                style="background-image: url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1600&q=80')">
+            </div>
+            <div class="booking-bg-overlay"></div>
+            <div class="container">
+                <div class="booking-wrapper">
+                    <div class="booking-content">
+                        <span class="section-label light">Reserve Your Room</span>
+                        <h2 class="section-title" style="color:#fff;">Book Your Stay</h2>
+                        <p style="color:rgba(255,255,255,0.8);">Reserve your room today and prepare for an unforgettable
+                            experience at Luxe Hotel.</p>
+                        <div class="booking-perks">
+                            <div class="perk-item"><i class="fa-solid fa-shield-halved"></i><span>Free
+                                    Cancellation</span></div>
+                            <div class="perk-item"><i class="fa-solid fa-tag"></i><span>Best Price Guarantee</span>
+                            </div>
+                            <div class="perk-item"><i class="fa-solid fa-clock"></i><span>Instant Confirmation</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="booking-form-container">
+                        <form id="booking-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label><i class="fa-solid fa-user"></i> Full Name</label>
+                                    <input type="text" id="b-name" placeholder="e.g. Ahmed Khan" required>
+                                </div>
+                                <div class="form-group">
+                                    <label><i class="fa-solid fa-envelope"></i> Email Address</label>
+                                    <input type="email" id="b-email" placeholder="e.g. ahmed@email.com" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label><i class="fa-solid fa-phone"></i> Phone Number</label>
+                                    <input type="tel" id="b-phone" placeholder="e.g. +92 319 960 20" required>
+                                </div>
+                                <div class="form-group">
+                                    <label><i class="fa-solid fa-users"></i> Guests</label>
+                                    <input type="number" id="b-guests" min="1" max="10" placeholder="Number of guests"
+                                        required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label><i class="fa-solid fa-calendar-check"></i> Check-in</label>
+                                    <input type="date" id="b-checkin" required>
+                                </div>
+                                <div class="form-group">
+                                    <label><i class="fa-solid fa-calendar-xmark"></i> Check-out</label>
+                                    <input type="date" id="b-checkout" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label><i class="fa-solid fa-bed"></i> Select Room</label>
+                                    <select id="b-room" required>
+                                        <option value="">Choose Room Type</option>
+                                        <option value="single">Single Room — $120/night</option>
+                                        <option value="double">Double Room — $200/night</option>
+                                        <option value="deluxe">Deluxe Room — $350/night</option>
+                                        <option value="suite">Suite Room — $600/night</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label><i class="fa-solid fa-credit-card"></i> Payment Option</label>
+                                    <select id="b-payment" required>
+                                        <option value="Credit Card">Credit/Debit Card</option>
+                                        <option value="PayPal">PayPal</option>
+                                        <option value="Pay at Desk">Pay at Desk</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div id="booking-price-preview" class="booking-price-preview" style="display:none;">
+                                <span class="price-label">Estimated Total:</span>
+                                <span class="price-value" id="price-total">$0</span>
+                            </div>
+                            <button type="submit" class="btn-primary w-100">
+                                <i class="fa-solid fa-check-circle"></i> Confirm Booking
+                            </button>
+                            <p class="small-text mt-2">* A confirmation summary will appear after booking.</p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section">
+            <div class="container">
+                <span class="section-label">Visual Tour</span>
+                <h2 class="section-title text-center">Gallery</h2>
+                <div class="gallery-grid">
+                    <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=800&q=80"
+                        alt="Hotel Exterior" class="gallery-item gallery-large">
+                    <img src="https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?auto=format&fit=crop&w=600&q=80"
+                        alt="Grand Lobby" class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80"
+                        alt="Fine Dining Restaurant" class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=600&q=80"
+                        alt="Luxury Suite Interior" class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=600&q=80"
+                        alt="Grand Event Hall" class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=800&q=80"
+                        alt="Infinity Pool" class="gallery-item gallery-wide">
+                    <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=80"
+                        alt="Spa & Wellness" class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=600&q=80"
+                        alt="Hotel Reception" class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80"
+                        alt="Gourmet Cuisine" class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=600&q=80"
+                        alt="Luxury Bedroom" class="gallery-item">
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews Section -->
+        <section id="reviews" class="section alt-bg">
+            <div class="container">
+                <span class="section-label">Testimonials</span>
+                <h2 class="section-title text-center">Guest Experiences</h2>
+                <div class="reviews-slider">
+                    <div class="review-card">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial">"Absolutely stunning! The deluxe room exceeded my expectations. The staff
+                            was incredibly welcoming and the food was divine."</p>
+                        <div class="guest-profile">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80"
+                                alt="Sarah Jenkins" class="guest-avatar" loading="lazy">
+                            <div>
+                                <h4 class="guest-name">Sarah Jenkins</h4>
+                                <span class="guest-location"><i class="fa-solid fa-location-dot"></i> New York,
+                                    USA</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <p class="testimonial">"A perfect blend of luxury and comfort. We enjoyed every moment of our
+                            anniversary stay here. Will definitely return!"</p>
+                        <div class="guest-profile">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80"
+                                alt="Michael Chen" class="guest-avatar" loading="lazy">
+                            <div>
+                                <h4 class="guest-name">Michael Chen</h4>
+                                <span class="guest-location"><i class="fa-solid fa-location-dot"></i> San Francisco,
+                                    USA</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial">"The spa experience was transcendent. I've stayed at many 5-star hotels
+                            but Luxe truly stands apart. The attention to detail is remarkable."</p>
+                        <div class="guest-profile">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=150&q=80"
+                                alt="Emma Williams" class="guest-avatar" loading="lazy">
+                            <div>
+                                <h4 class="guest-name">Emma Williams</h4>
+                                <span class="guest-location"><i class="fa-solid fa-location-dot"></i> London, UK</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="testimonial">"Business travel has never been this enjoyable. The suite was immaculate,
+                            the concierge service was top-notch, and the restaurant is world-class."</p>
+                        <div class="guest-profile">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80"
+                                alt="James Rodriguez" class="guest-avatar" loading="lazy">
+                            <div>
+                                <h4 class="guest-name">James Rodriguez</h4>
+                                <span class="guest-location"><i class="fa-solid fa-location-dot"></i> Madrid,
+                                    Spain</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feedback-form-container">
+                    <h3>Leave Your Feedback</h3>
+                    <form id="feedback-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Review" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-outline">Submit Feedback</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Page Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <span class="section-label">Reach Us</span>
+                <h2 class="section-title text-center">Get In Touch</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <!-- Contact hero image -->
+                        <div class="contact-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=800&q=80"
+                                alt="Luxe Hotel Exterior" loading="lazy">
+                            <div class="contact-img-overlay">
+                                <div class="contact-img-badge">
+                                    <i class="fa-solid fa-concierge-bell"></i>
+                                    <span>24/7 Concierge</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="contact-details">
+                            <div class="info-item">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>
+                                    <h4>Address</h4>
+                                    <p>123 Luxury Avenue, University Town,<br>Peshawar, Khyber Pakhtunkhwa, Pakistan</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <div>
+                                    <h4>Phone Number</h4>
+                                    <p>+92 19 960 8820</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p> mudassiruseit@gmail..com</p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa-solid fa-clock"></i>
+                                <div>
+                                    <h4>Front Desk Hours</h4>
+                                    <p>Open 24 hours, 7 days a week</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="map-container">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d106171.42047840553!2d71.4295!3d34.0151!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38d917b1c9b3b8e7%3A0x3cd1c5e6e5e5e5e5!2sPeshawar%2C%20Khyber%20Pakhtunkhwa%2C%20Pakistan!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s"
+                                width="100%" height="260" style="border:0; border-radius: 10px;" allowfullscreen=""
+                                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                    <div class="contact-form-container">
+                        <div class="contact-form-header">
+                            <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=800&q=80"
+                                alt="Hotel Reception" loading="lazy">
+                            <div class="contact-form-header-overlay">
+                                <h3>Send Us a Message</h3>
+                                <p>We'll respond within 24 hours</p>
+                            </div>
+                        </div>
+                        <div class="contact-form-body">
+                            <form id="contact-form">
+                                <div class="form-group">
+                                    <label>Your Name</label>
+                                    <input type="text" placeholder="e.g. Ahmed Khan" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Your Email</label>
+                                    <input type="email" placeholder="e.g. ahmed@email.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Subject</label>
+                                    <input type="text" placeholder="e.g. Room Inquiry" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Message</label>
+                                    <textarea placeholder="Write your message here…" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="btn-primary w-100">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">LUXE.</div>
+                    <p>Experience the pinnacle of luxury and comfort. Your extraordinary journey begins here.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#rooms">Rooms</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="food.html">Food</a></li>
+                        <li><a href="#booking">Booking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe for exclusive offers and updates.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email Address" required>
+                        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Luxe Hotel. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         CHATBOT WIDGET
+         ===================================================================== -->
+    <!-- Floating Chat Button -->
+    <div id="chat-fab" class="chat-fab" aria-label="Open chat assistant" role="button" tabindex="0">
+        <div class="chat-fab-icon">
+            <i class="fa-solid fa-comment-dots chat-icon-open"></i>
+            <i class="fa-solid fa-xmark chat-icon-close"></i>
+        </div>
+        <div class="chat-fab-pulse"></div>
+        <div class="chat-fab-badge">1</div>
+    </div>
+
+    <!-- Chat Window -->
+    <div id="chat-window" class="chat-window" role="dialog" aria-label="Luxe Hotel Chat Assistant">
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="chat-header-avatar">
+                <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=80&q=80"
+                    alt="Luxe Concierge">
+                <span class="chat-online-dot"></span>
+            </div>
+            <div class="chat-header-info">
+                <h4>Luxe Concierge</h4>
+                <span class="chat-status"><span class="status-dot"></span>Online — Typically replies instantly</span>
+            </div>
+            <div class="chat-header-actions">
+                <button class="chat-minimize-btn" id="chat-minimize" aria-label="Minimize chat"><i
+                        class="fa-solid fa-minus"></i></button>
+                <button class="chat-close-btn" id="chat-close" aria-label="Close chat"><i
+                        class="fa-solid fa-xmark"></i></button>
+            </div>
+        </div>
+
+        <!-- Quick Suggestions -->
+        <div class="chat-suggestions" id="chat-suggestions">
+            <p class="suggestions-label">Quick questions:</p>
+            <div class="suggestions-list">
+                <button class="suggestion-chip" data-msg="What rooms are available?">🛏️ Room Types</button>
+                <button class="suggestion-chip" data-msg="What are the check-in and check-out times?">🕐 Check-in
+                    Times</button>
+                <button class="suggestion-chip" data-msg="Tell me about the spa services">💆 Spa Services</button>
+                <button class="suggestion-chip" data-msg="How do I make a booking?">📅 Book a Room</button>
+                <button class="suggestion-chip" data-msg="What is the restaurant menu like?">🍽️ Restaurant</button>
+                <button class="suggestion-chip" data-msg="Where is the hotel located?">📍 Location</button>
+            </div>
+        </div>
+
+        <!-- Messages Body -->
+        <div class="chat-body" id="chat-body">
+            <!-- Messages injected by JS -->
+        </div>
+
+        <!-- Typing Indicator -->
+        <div class="chat-typing" id="chat-typing">
+            <div class="typing-avatar">
+                <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=40&q=80"
+                    alt="">
+            </div>
+            <div class="typing-dots">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+
+        <!-- Input Footer -->
+        <div class="chat-footer">
+            <div class="chat-input-wrap">
+                <input type="text" id="chat-input" placeholder="Ask me anything about Luxe Hotel…" autocomplete="off"
+                    maxlength="300">
+                <button id="chat-send" class="chat-send-btn" aria-label="Send message">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </div>
+            <p class="chat-footer-note">Powered by Luxe AI Concierge · <a href="#contact">Contact Us</a></p>
+        </div>
+    </div>
+
+    <!-- GSAP & Plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>

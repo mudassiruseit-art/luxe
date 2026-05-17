@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Hotel | Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body class="admin-body" style="opacity: 0; transition: opacity 0.3s ease;">
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-circle"></div>
+        <div class="loader-text">Loading LUXE...</div>
+    </div>
+
+    <!-- Sidebar Overlay (mobile) -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <div class="admin-layout">
+        <!-- Sidebar -->
+        <aside class="admin-sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">LUXE.</div>
+                <button class="icon-btn mobile-close-btn" id="close-sidebar"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="sidebar-user">
+                <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=100&q=80" alt="Admin">
+                <div class="user-info">
+                    <h4>Admin User</h4>
+                    <p id="admin-email-display" style="font-size:0.75rem;word-break:break-all;">Manager</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-target="overview">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item" data-target="bookings">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>Manage Bookings</span>
+                </a>
+                <a href="#" class="nav-item" data-target="rooms">
+                    <i class="fa-solid fa-bed"></i>
+                    <span>Manage Rooms</span>
+                </a>
+                <a href="#" class="nav-item" data-target="customers">
+                    <i class="fa-solid fa-users"></i>
+                    <span>Manage Customers</span>
+                </a>
+                <a href="#" class="nav-item" data-target="food-orders">
+                    <i class="fa-solid fa-bell-concierge"></i>
+                    <span>Food Orders</span>
+                </a>
+                <a href="#" class="nav-item" data-target="food-menu">
+                    <i class="fa-solid fa-utensils"></i>
+                    <span>Food Menu</span>
+                </a>
+                <a href="#" class="nav-item" data-target="payments">
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+                    <span>Payment Records</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#" id="logout-btn" class="nav-item text-danger">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    <span>Secure Logout</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="admin-main">
+            <!-- Topbar -->
+            <div class="admin-topbar">
+                <div class="topbar-left">
+                    <button class="icon-btn mobile-menu-btn" id="open-sidebar"><i class="fa-solid fa-bars"></i></button>
+                    <h2 class="page-title" id="page-title">Dashboard Overview</h2>
+                </div>
+                <div class="topbar-right">
+                    <button class="icon-btn" id="theme-toggle"><i class="fa-solid fa-moon"></i></button>
+                    <div class="notification-wrapper">
+                        <button class="icon-btn"><i class="fa-regular fa-bell"></i></button>
+                        <span class="notification-badge" id="notif-badge">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="admin-content">
+                <!-- Overview Section -->
+                <section id="overview" class="admin-section active">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon bg-primary-light">
+                                <i class="fa-solid fa-calendar-check text-primary"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3>Total Bookings</h3>
+                                <p class="stat-number" id="stat-total-bookings">0</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon bg-success-light">
+                                <i class="fa-solid fa-door-open text-success"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3>Available Rooms</h3>
+                                <p class="stat-number" id="stat-available-rooms">0</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon bg-warning-light">
+                                <i class="fa-solid fa-users text-warning"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3>Total Customers</h3>
+                                <p class="stat-number" id="stat-total-customers">0</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon bg-info-light">
+                                <i class="fa-solid fa-sack-dollar text-info"></i>
+                            </div>
+                            <div class="stat-details">
+                                <h3>Total Revenue</h3>
+                                <p class="stat-number" id="stat-total-revenue">$0</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-grid">
+                        <div class="card col-span-2">
+                            <div class="card-header">
+                                <h3>Real-Time Room Availability</h3>
+                            </div>
+                            <div class="card-body">
+                                <div class="availability-bars" id="availability-bars">
+                                    <!-- Populated by JS -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <div class="card-header">
+                                <h3>Recent Activity</h3>
+                            </div>
+                            <div class="card-body">
+                                <ul class="activity-list" id="activity-list">
+                                    <!-- Populated by JS -->
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Bookings Section -->
+                <section id="bookings" class="admin-section">
+                    <div class="card">
+                        <div class="card-header d-flex justify-between align-center">
+                            <h3>Manage Bookings</h3>
+                            <div class="search-box">
+                                <i class="fa-solid fa-search"></i>
+                                <input type="text" id="search-bookings" placeholder="Search bookings...">
+                            </div>
+                        </div>
+                        <div class="card-body table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Booking ID</th>
+                                        <th>Customer Name</th>
+                                        <th>Room Type</th>
+                                        <th>Check-in</th>
+                                        <th>Check-out</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="bookings-table-body">
+                                    <!-- Populated by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Rooms Section -->
+                <section id="rooms" class="admin-section">
+                    <div class="card mb-4">
+                        <div class="card-header d-flex justify-between align-center">
+                            <h3>Manage Rooms Inventory</h3>
+                            <button class="btn-primary btn-sm" id="btn-add-room"><i class="fa-solid fa-plus"></i> Add Room Category</button>
+                        </div>
+                        <div class="card-body table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Room Type</th>
+                                        <th>Total Capacity</th>
+                                        <th>Currently Booked</th>
+                                        <th>Remaining</th>
+                                        <th>Base Price</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="rooms-table-body">
+                                    <!-- Populated by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Customers Section -->
+                <section id="customers" class="admin-section">
+                    <div class="card">
+                        <div class="card-header d-flex justify-between align-center">
+                            <h3>Customer Database</h3>
+                            <div class="search-box">
+                                <i class="fa-solid fa-search"></i>
+                                <input type="text" id="search-customers" placeholder="Search customers...">
+                            </div>
+                        </div>
+                        <div class="card-body table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Name</th>
+                                        <th>Email Address</th>
+                                        <th>Phone Number</th>
+                                        <th>Total Bookings</th>
+                                        <th>Total Spent</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="customers-table-body">
+                                    <!-- Populated by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Food Orders Section -->
+                <section id="food-orders" class="admin-section">
+                    <div class="card">
+                        <div class="card-header d-flex justify-between align-center">
+                            <h3>Food Orders</h3>
+                            <div class="search-box">
+                                <i class="fa-solid fa-search"></i>
+                                <input type="text" id="search-food-orders" placeholder="Search orders...">
+                            </div>
+                        </div>
+                        <div class="card-body table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Order ID</th>
+                                        <th>Customer</th>
+                                        <th>Room</th>
+                                        <th>Item(s)</th>
+                                        <th>Qty</th>
+                                        <th>Total</th>
+                                        <th>Status</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="food-orders-table-body">
+                                    <!-- Populated by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Food Menu Section -->
+                <section id="food-menu" class="admin-section">
+                    <div class="card mb-4">
+                        <div class="card-header d-flex justify-between align-center">
+                            <h3>Manage Food Menu</h3>
+                            <button class="btn-primary btn-sm" id="btn-add-food"><i class="fa-solid fa-plus"></i> Add Dish</button>
+                        </div>
+                        <div class="card-body table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Image</th>
+                                        <th>Dish Name</th>
+                                        <th>Category</th>
+                                        <th>Price</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="food-menu-table-body">
+                                    <!-- Populated by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Payments Section -->
+                <section id="payments" class="admin-section">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3>Payment Records</h3>
+                        </div>
+                        <div class="card-body table-responsive">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Transaction ID</th>
+                                        <th>Booking ID</th>
+                                        <th>Customer</th>
+                                        <th>Date</th>
+                                        <th>Amount</th>
+                                        <th>Method</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="payments-table-body">
+                                    <!-- Populated by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Modals -->
+    <div id="room-modal" class="modal-overlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>Add/Edit Room Category</h3>
+                <button class="icon-btn" id="close-room-modal"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="modal-body">
+                <form id="room-form">
+                    <div class="form-group">
+                        <label>Room Type ID (e.g. single, deluxe)</label>
+                        <input type="text" id="room-type-id" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Display Name</label>
+                        <input type="text" id="room-display-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Total Capacity (Inventory)</label>
+                        <input type="number" id="room-capacity" min="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Price per night ($)</label>
+                        <input type="number" id="room-price" min="1" required>
+                    </div>
+                    <button type="submit" class="btn-primary w-100 mt-2">Save Room Category</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firebase Auth Logic (Compat SDK for local file:// support) -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>
